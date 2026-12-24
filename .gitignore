@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.dart_tool/
+data/test/
+data/t12*/
